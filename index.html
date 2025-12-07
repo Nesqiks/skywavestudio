@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SkyWave Studio</title>
+  <style>
+    :root{--accent:#6EE7B7;--dark:#0f172a;--muted:#64748b;--bg:#0b1220}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#020617 0%, #07132a 100%);color:#e6eef8}
+    .wrap{max-width:1000px;padding:36px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04203a}
+    h1{font-size:28px;margin:0}
+    nav a{color:var(--accent);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:flex;gap:32px;align-items:center;margin-bottom:28px}
+    .hero .left{flex:1}
+    .cta{display:inline-block;background:var(--accent);color:#04203a;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+    section{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px;margin-bottom:18px}
+    h2{margin-top:0;color:#bfeadf}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    ul{margin:0;padding-left:18px}
+    .footer{font-size:13px;color:var(--muted);text-align:center;padding:14px}
+    .price{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+    .contact-form input,.contact-form textarea{width:100%;padding:8px;margin-top:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    .contact-form button{margin-top:8px;padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:#04203a;font-weight:700}
+    @media(max-width:720px){.hero{flex-direction:column;align-items:flex-start}.logo .mark{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">SW</div>
+        <div>
+          <h1>SkyWave Studio</h1>
+          <div style="color:var(--muted);font-size:13px">Profesionāla jauniešu skaņu ierakstu studija</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Pakalpojumi</a>
+        <a href="#prices">Cenas</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <h2>Kas mēs esam</h2>
+        <p>SkyWave Studio — moderna skaņu ierakstu studija Rīgā, kas specializējas vokāla ierakstā, miksēšanā, masteringā, podkāstiem un mūzikas producēšanā. Mūsu misija — palīdzēt jaunajiem mūziķiem radīt profesionālu skaņu un izplatīt savu mūziku.</p>
+        <p><a class="cta" href="#contact">Rezervēt laiku</a></p>
+      </div>
+      <div class="right" style="min-width:260px">
+        <section>
+          <h3>Kontaktinformācija</h3>
+          <div>www.skywavestudio.lv</div>
+          <div>Instagram: <a href="https://instagram.com/skywavestudio" style="color:var(--accent)">@skywavestudio</a></div>
+          <div style="margin-top:8px;color:var(--muted)">Adrese: Rīga, piemērs iela 12<br>Tālrunis: +371 20000000</div>
+        </section>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Pakalpojumi</h2>
+      <div class="grid">
+        <div>
+          <h4>Ieraksts</h4>
+          <ul>
+            <li>Vokāla ieraksts — profesionāls mikrofons un akustika</li>
+            <li>Instrumentu ieraksts — akustiskie un elektriskie instrumenti</li>
+            <li>Podkāstu ieraksts un apstrāde</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Miksēšana & Masterings</h4>
+          <ul>
+            <li>Stereomiksēšana</li>
+            <li>Masterings atbilstoši straumēšanas platformu prasībām</li>
+            <li>Premade un custom paketes</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Papildus pakalpojumi</h4>
+          <ul>
+            <li>Bītu izstrāde un bitu pirkšana</li>
+            <li>Foto/video promo sesijas</li>
+            <li>Palīdzība ar mūzikas publicēšanu (Spotify/Apple)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="uniqueness">
+      <h2>Unikalitāte</h2>
+      <p>SkyWave Studio apvieno modernu aprīkojumu (Neumann, Apollo), stilīgu interjeru un digitālo pieredzi (TikTok Live iespējas). Mēs piedāvājam draudzīgas cenas jaunajiem māksliniekiem un pilnu pakalpojumu komplektu: ieraksts, miksēšana, māstering un promo foto vienā vietā.</p>
+    </section>
+
+    <section id="prices">
+      <h2>Cenas</h2>
+      <div class="grid">
+        <div class="price">
+          <strong>Vokāla ieraksts</strong><div>25 €/stunda</div>
+        </div>
+        <div class="price">
+          <strong>Miksēšana</strong><div>40–60 € par dziesmu</div>
+        </div>
+        <div class="price">
+          <strong>Masterings</strong><div>30 € par dziesmu</div>
+        </div>
+        <div class="price">
+          <strong>Podkāstu ieraksts</strong><div>20 €/stunda</div>
+        </div>
+        <div class="price">
+          <strong>Bīts</strong><div>50–120 € (atkarībā no līguma)</div>
+        </div>
+        <div class="price">
+          <strong>Studijas noma</strong><div>20 €/stunda</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="audience">
+      <h2>Mērķauditorija</h2>
+      <p>Mūsu galvenā mērķauditorija: jaunie mūziķi (14–25 g.), reperi, popmākslinieki, TikTok/Instagram satura veidotāji, podkāstu autori un mazie uzņēmumi, kas vēlas reklāmas ierakstus.</p>
+    </section>
+
+    <section id="marketing">
+      <h2>Reklāma</h2>
+      <ul>
+        <li>Instagram un TikTok — video ar ierakstu procesiem un aizkulisēm</li>
+        <li>Instagram Ads — budžets 1–3 €/dienā sākotnēji</li>
+        <li>YouTube Shorts ar labākajiem klipiem</li>
+        <li>Sadarbība ar skolām un mūzikas skolas pasākumos</li>
+        <li>Bezmaksas ieraksti konkursu uzvarētājiem kā PR</li>
+      </ul>
+    </section>
+
+    <section id="sales">
+      <h2>Pārdošana un rezervācijas</h2>
+      <p>Rezervācijas caur mājaslapu, Instagram DM vai pa telefonu. Apmaksa: Revolut, Swedbank vai skaidrā. Piedāvājam dāvanu kartes un pakotnes ar atlaidēm.</p>
+    </section>
+
+    <section id="team">
+      <h2>Komanda</h2>
+      <ul>
+        <li>1 x profesionāls skaņu inženieris</li>
+        <li>1 x mārketinga speciālists (sociālie tīkli)</li>
+        <li>1 x foto/video speciālists</li>
+        <li>Ārštata producenti un komponisti pēc nepieciešamības</li>
+      </ul>
+    </section>
+
+    <section id="achievement">
+      <h2>Galvenie sasniegumi</h2>
+      <ul>
+        <li>Jauniešu orientēta studija ar TikTok Live iespējām</li>
+        <li>Komplektēts pakalpojums: ieraksts + miksēšana + foto + publicēšana</li>
+        <li>Atbalsts jaunajiem māksliniekiem un lētas iesākuma cenas</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Kontakt</h2>
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:12px">
+        <div>
+          <p>Adrese: Rīga, Piemērs iela 12</p>
+          <p>E-pasts: info@skywavestudio.lv</p>
+          <p>Tālrunis: +371 20000000</p>
+          <p>Instagram: <a href="https://instagram.com/skywavestudio" style="color:var(--accent)">@skywavestudio</a></p>
+        </div>
+        <div>
+          <form class="contact-form" onsubmit="alert('Form submission disabled in demo. Please contact via email or Instagram.'); return false;">
+            <label>Vārds</label>
+            <input type="text" placeholder="Tavs vārds" required>
+            <label>E-pasts</label>
+            <input type="email" placeholder="epasts@example.com" required>
+            <label>Ziņa</label>
+            <textarea rows="4" placeholder="Raksti ziņu..."></textarea>
+            <button type="submit">Sūtīt ziņu</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">© 2025 SkyWave Studio — visi tiesības paturētas</div>
+  </div>
+</body>
+</html>
